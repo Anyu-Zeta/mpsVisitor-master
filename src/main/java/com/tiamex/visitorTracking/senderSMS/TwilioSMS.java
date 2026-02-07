@@ -25,9 +25,9 @@ public class TwilioSMS extends SenderSMS{
     }
     
     private TwilioSMS(){
-        accountSid = "AC38e6f83ef562357c471005bd06053e7d";
-        authToken = "4158e169d71f11b0dd6ac3dadebbd1af";
-        twilioPhone = "+18132134495";
+        accountSid = "";
+        authToken = "";
+        twilioPhone = ""
     }
     
     @Override
